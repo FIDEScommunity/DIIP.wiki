@@ -15,3 +15,10 @@ https://issuer.talao.co/.well-known/openid-configuration
 
 NGDIL
 https://api.ngdil-demo.tanglelabs.io/.well-known/openid-credential-issuer
+* National ID
+* Volunteer Badge
+* School Course Certificate
+* Staff ID
+* Employee ID
+* OpenBadgeCredential - Higher Education Information Literacy Level 1
+* OpenBadgeCredential - Business Innovation & Interdisciplinair Samenwerken
