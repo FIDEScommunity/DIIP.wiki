@@ -1,17 +1,40 @@
 Sphereon issuer:
 https://ssi.sphereon.com/pf3/.well-known/openid-credential-issuer
+* DBC Guest (DIIP)
+* Example University Degree - OpenBadge
+* Permanent Resident Card
+* Sphereon gast
+* VerifiedEmployee
 
 DBC issuer:
 https://ssi.dutchblockchaincoalition.org/agent/.well-known/openid-credential-issuer
+* Conference Attendee
 
 Credenco/Insigne
 https://vog.insigne.acc.credenco.com/.well-known/openid-credential-issuer
+* OpenBadgeCredential
+* VerifiableId
+* VOGCredential
 
 WaltID
 https://issuer.portal.walt.id/.well-known/openid-credential-issuer
+* BankId
+* KycChecksCredential
+* KycDataCredential
+* PassportCh
+* PND91Credential
+* MortgageEligibility
+* PortableDocumentA1
+* OpenBadgeCredential
+* VaccinationCertificate
+* WalletHolderCredential
+* UniversityDegree
+* VerifiableId
 
 Talao
 https://issuer.talao.co/.well-known/openid-configuration
+* 
+
 
 NGDIL
 https://api.ngdil-demo.tanglelabs.io/.well-known/openid-credential-issuer
