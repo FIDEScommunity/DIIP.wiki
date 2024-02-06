@@ -12,3 +12,6 @@ https://issuer.portal.walt.id/.well-known/openid-credential-issuer
 
 Talao
 https://issuer.talao.co/.well-known/openid-configuration
+
+NGDIL
+https://api.ngdil-demo.tanglelabs.io/.well-known/openid-credential-issuer
