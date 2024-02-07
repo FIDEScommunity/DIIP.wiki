@@ -12,7 +12,7 @@ https://ssi.dutchblockchaincoalition.org/agent/.well-known/openid-credential-iss
 
 Animo:
 https://openid4vc.animo.id/oid4vci/e451c49f-1186-4fe4-816d-a942151dfd59/.well-known/openid-credential-issuer
-Playground, more info https://animo.id, /contact person Timo Glastra timo@animo.id
+* Playground, more info https://animo.id, /contact person Timo Glastra timo@animo.id
 
 Credenco/Insigne
 https://vog.insigne.acc.credenco.com/.well-known/openid-credential-issuer
